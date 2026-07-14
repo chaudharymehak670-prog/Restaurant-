@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.inner {
+    width: 90%;
+    margin: 0 auto;
+}
+
+html {
+    font-size: 20px;
+    /* font-family: "Nunito", sans-serif; */
+
+}
+
+.one {
+    font-family: Pacifico, cursive;
+    font-weight: 400;
+    color: #ffa016;
+}
+
+.menu {
+    width: 40%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.logo {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding-top: 10px;
+}
+
+.logo i {
+    color: #ffa016;
+    padding-right: 5px;
+}
+
+.ban {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.items {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding-top: 30px;
+}
+
+.lok {
+    width: 49%;
+    display: flex;
+    flex-wrap: wrap;
+    padding-bottom: 10px;
+
+}
+
+.ph {
+    width: 80px;
+}
+
+.ph1 {
+    padding-left: 10px;
+}
+
+.lok img {
+    width: 100%;
+}
+
+span {
+    font-size: 1.25rem;
+    font-weight: 800;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.ph1 hr {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+span p {
+    color: #ffa016;
+}
+
+/* section5 */
+.section5 {
+    background: #0f172a;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+
+}
+.tot{
+    width: 50%;
+}
+
+
+
+.tot {
+    width: 100%;
+    background-image: url(/image/image\ \(21\).jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+
+
+
+.pot {
+    width: 50%;
+}

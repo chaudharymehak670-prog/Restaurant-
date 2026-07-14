@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.inner{
+    width: 90%;
+    margin: 0 auto;
+}
+.one {
+    font-family: Pacifico, cursive;
+    color: #ffa016;
+    font-weight: 300;
+ }
+.place{
+    display: flex;
+    flex-wrap: wrap;
+    color: aliceblue;
+}
+.new{
+    width: 50%;
+    background-image: url(image/image\ \(21\).jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.old{
+    width: 50%;
+    background:#0f172a;
+    padding: 40px;
+}
+
+.table{
+    width: 100%;
+}
+.name{
+    width: 100%;
+    /* height: 30vh; */
+    /* background: wheat; */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 10px;
+    align-content: space-between;
+    gap: 10px;
+}
+ .input{
+    width: 49%;
+    height: 12vh;
+    /* background:yellow; */
+    font-size: 1.25rem;
+    padding: 10px;
+}
+.req{
+    width: 100%;
+    height: 15vh;
+    font-size: 1.25rem;
+    padding: 10px;
+}

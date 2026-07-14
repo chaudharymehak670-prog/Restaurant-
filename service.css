@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.inner {
+    width: 90%;
+    margin: 0 auto;
+}
+
+html {
+    font-size: 20px;
+    /* font-family: "Heebo", sans-serif; */
+}
+
+.one {
+    font-family: Pacifico, cursive;
+    font-weight: 400;
+    color: #ffa016;
+}
+
+.sixhead {
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+
+}
+
+.sixmain {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.chef {
+    width: 23%;
+    background: whitesmoke;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    transition: 2s;
+}
+
+.chef img {
+    width: 80%;
+    border-radius: 100%;
+}
+
+.chef h5 {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-weight: 800;
+    font-size: 1.20rem;
+}
